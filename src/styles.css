@@ -948,8 +948,9 @@ h2 em {
 }
 .course-meta {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 15px;
+  gap: 8px 15px;
   color: var(--muted);
   font-size: 8px;
   letter-spacing: 1.5px;
@@ -1029,6 +1030,35 @@ h2 em {
   color: var(--text);
   line-height: 1.8;
   margin-top: 7px;
+}
+.research-support {
+  margin-top: 48px;
+}
+.research-support h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+.research-support ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.research-support li {
+  padding: 20px 0;
+  border-top: 1px solid #4b6051;
+}
+.research-support h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.research-support p {
+  color: #b5c5b6;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.news-intro {
+  color: var(--muted);
+  margin-top: 12px;
 }
 .news-list {
   margin-top: 30px;

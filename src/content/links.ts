@@ -4,6 +4,7 @@ import { scholarProfileUrl } from "./publicationCategories";
 export const professionalLinks: ProfessionalLink[] = [
   { label: "Google Scholar", url: scholarProfileUrl },
   { label: "LinkedIn", url: "https://www.linkedin.com/in/abirmhadi" },
+  { label: "GitHub", url: "https://github.com/abirhadi" },
   {
     label: "NKU faculty profile",
     url: "https://www.nku.edu/our-people/profiles/informatics/sca/abir-hadi.html",

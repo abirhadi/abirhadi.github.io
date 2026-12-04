@@ -30,10 +30,10 @@ export const profile = {
   },
   direction: "Toward Verifiable Lifelong Intelligent Systems",
   introduction:
-    "I study how intelligent systems can learn, adapt, and act reliably—connecting foundational AI research with the challenges of the real world.",
+    "I study how intelligent systems can learn, adapt their computation, and act reliably under changing tasks, environments, and resource constraints.",
   biography: [
-    "I’m a computer scientist and tenure-track assistant professor at Northern Kentucky University. My work connects artificial intelligence, autonomous software systems, and machine perception, with a particular interest in how learning systems can become more efficient, adaptive, and reliable.",
-    "I earned my Ph.D. in Computer Science from South Dakota State University in 2025, where I worked in research and teaching. Before academia, I worked as an R&D Software Engineer at Nerddevs Ltd. That experience continues to shape how I connect scientific questions with practical engineering.",
+    "I’m a computer scientist and tenure-track assistant professor in the School of Computing and Analytics at Northern Kentucky University. My research connects efficient and adaptive machine intelligence, autonomous and verifiable AI systems, and multimodal perception.",
+    "I earned my Ph.D. in Computer Science from South Dakota State University in 2025, where my doctoral research focused on computation-efficient deep learning for computer vision and vision-language tasks through network pruning. Before academia, I worked as an R&D Software Engineer at Nerddevs Ltd. That experience continues to shape how I connect scientific questions with practical engineering.",
   ],
   aboutHeading: {
     opening: "Foundational questions.",
@@ -41,7 +41,7 @@ export const profile = {
     ending: "consequences.",
   },
   vision:
-    "My long-term ambition is to build systems that continually learn and adapt while maintaining formally specified, verifiable guarantees about their behavior. Current work on agents, verification, continual learning, and efficiency contributes toward this scientific goal.",
+    "My long-term research objective is to develop intelligent systems that continually acquire and adapt capabilities, reorganize their computation as objectives change, and provide meaningful evidence of reliability. Current research investigates continual learning, computational optimization, autonomous agents, and verification. Formal behavioral guarantees remain a long-term goal.",
   teachingPhilosophy:
     "I want students to understand not only how to build a system, but why it works. My teaching connects clear foundations, hands-on implementation, and careful reasoning—giving students the tools to ask better questions and engineer thoughtful solutions.",
   contactHeading: {
@@ -57,7 +57,7 @@ export const profile = {
   // Add public/abir-hadi-cv.pdf, then set cvPath to 'abir-hadi-cv.pdf'. No button appears until configured.
   cvPath: undefined as string | undefined,
   description:
-    "Abir Mohammad Hadi, Ph.D., Assistant Professor at Northern Kentucky University. Research in reliable autonomous systems, efficient and adaptive AI, and intelligent sensing.",
+    "Abir Mohammad Hadi, Ph.D., Assistant Professor at Northern Kentucky University. Research in verifiable autonomous systems, continual learning, computational optimization, and intelligent sensing.",
   sources: [
     "https://www.nku.edu/our-people/profiles/informatics/sca/abir-hadi.html",
   ],

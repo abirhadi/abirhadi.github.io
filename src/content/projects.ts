@@ -1,74 +1,91 @@
 import type { Project } from "./types";
-// Themes are not claims of funded projects or completed outcomes. Add confirmed links as available.
+
+// Research questions and status labels distinguish investigations from achieved results.
 export const projects: Project[] = [
   {
     id: "multi-agent",
-    title: "Heterogeneous agents for autonomous software engineering",
+    title:
+      "Understanding Requirements, Creativity, and Verification in End-to-End Collaborative Multi-Agent Software Engineering",
     shortTitle: "From requirements to working software",
     area: "autonomous",
-    status: "Research theme",
+    status: "Ongoing research",
     summary:
-      "Exploring how agents with different roles and capabilities can collaborate to generate web applications.",
+      "Investigating how collaborative AI agents interpret requirements and generate functional web applications.",
     motivation:
-      "Turning a natural-language requirement into reliable software involves interpretation, coordination, and evaluation. This theme examines how agent specialization and collaboration could support that process.",
+      "This project examines the relationship between requirement fulfillment, functional correctness, and design diversity in AI-generated software through controlled experiments and behavioral evaluation.",
     methods: [
       "Multi-agent systems",
-      "Requirement interpretation",
-      "Web application generation",
-    ],
-    publicationIds: [],
-  },
-  {
-    id: "verification",
-    title:
-      "Requirements, verification, and design diversity in AI-generated software",
-    shortTitle: "Asking more of generated software",
-    area: "autonomous",
-    status: "Research theme",
-    summary:
-      "Examining functional correctness and design diversity in software produced by AI systems.",
-    motivation:
-      "A plausible interface is only one part of a working application. This theme considers how explicit requirements and behavioral checks can help evaluate generated systems, alongside the diversity of their designs.",
-    methods: [
-      "Functional verification",
-      "Behavioral evaluation",
+      "Requirements engineering",
+      "Functional testing",
       "Design diversity",
     ],
     publicationIds: [],
   },
   {
     id: "compression",
-    title: "Neural network compression and efficient learning",
-    shortTitle: "Learning with less",
+    title: "Lifelong Task-Aware, Model-Agnostic Computational Self-Optimization",
+    shortTitle: "Learning to optimize computation",
+    area: "efficient",
+    status: "Ongoing research",
+    summary:
+      "Investigating whether computational optimization strategies can be learned and transferred across models, tasks, and resource constraints.",
+    motivation:
+      "The long-term objective is to develop reusable optimization capabilities that select and coordinate computational transformations as objectives evolve, while evaluating trade-offs among efficiency, performance, and reliability.",
+    methods: [
+      "Task-aware compression",
+      "Multi-objective optimization",
+      "Transfer learning",
+      "Adaptive computation",
+    ],
+    publicationIds: [
+      "dissertation-2025",
+      "intrinsic-2024",
+      "pruning-2023",
+      "complexity-2022",
+    ],
+  },
+  {
+    id: "verification",
+    title: "Verification of compressed AI models",
+    shortTitle: "Reliability under computational change",
     area: "efficient",
     status: "Research theme",
     summary:
-      "Investigating the relationship between task complexity, network structure, and efficient computation.",
+      "Exploring how compression-induced changes in model behavior can be characterized, tested, and potentially verified.",
     motivation:
-      "Resource constraints make model size consequential. Published work investigates task-dependent complexity and reinforcement learning for pruning; this theme connects those questions to adaptive learning.",
-    methods: [
-      "Deep reinforcement learning",
-      "Structured pruning",
-      "Intrinsic dimension",
-    ],
-    publicationIds: ["intrinsic-2024", "pruning-2023", "complexity-2022"],
+      "When a model's computational structure is modified, aggregate accuracy alone may not capture changes in reliability. This direction investigates behavioral evaluation and verification of compressed models.",
+    methods: ["Model compression", "Behavioral evaluation", "Verification"],
+    publicationIds: ["dissertation-2025", "intrinsic-2024"],
+  },
+  {
+    id: "continual-learning",
+    title: "Learning Without Forgetting: A Deep Dive on Continual Learning in LLMs and VLMs",
+    shortTitle: "Learning without forgetting",
+    area: "efficient",
+    status: "Completed research",
+    summary:
+      "A Summer 2026 fellowship project examining continual learning in large language and vision-language models.",
+    motivation:
+      "The project synthesized existing work on continual learning and catastrophic forgetting, identified open problems, and established directions for subsequent empirical investigation.",
+    methods: ["Continual learning", "Catastrophic forgetting", "Literature synthesis"],
+    publicationIds: [],
   },
   {
     id: "thermal",
     title: "Thermal image-based infrastructure inspection",
     shortTitle: "Reading the physical world",
     area: "perception",
-    status: "Research theme",
+    status: "Ongoing research",
     summary:
-      "Exploring thermal imagery and intelligent sensing for understanding infrastructure condition.",
+      "Collaborative research on automated bridge deck inspection with RGB and thermal imagery.",
     motivation:
-      "Inspection requires interpreting observations in their physical context. This theme considers how computer vision and thermal sensing can support the analysis of infrastructure without assuming that every anomaly has the same cause.",
+      "Inspection requires interpreting observations in their physical context. This research integrates computer vision and thermal sensing to analyze infrastructure condition and detect delamination.",
     methods: [
       "Thermal imaging",
       "Computer vision",
       "Infrastructure inspection",
     ],
-    publicationIds: [],
+    publicationIds: ["bridge-delamination-2026", "bridge-inspection-2026"],
   },
   {
     id: "multimodal",
@@ -86,5 +103,18 @@ export const projects: Project[] = [
       "Anomaly classification",
     ],
     publicationIds: ["multimodal-2024"],
+  },
+  {
+    id: "agricultural-decision-support",
+    title: "Data-driven agricultural decision support",
+    shortTitle: "Intelligence for agricultural decisions",
+    area: "perception",
+    status: "Research theme",
+    summary:
+      "Collaborative research connecting sensor observations and predictive models with practical agricultural decisions.",
+    motivation:
+      "Published collaborations investigate non-destructive soil characterization and decision-oriented forecasting for irrigation management.",
+    methods: ["Predictive modeling", "Time-series forecasting", "Intelligent sensing"],
+    publicationIds: ["irrigation-2026", "soil-compaction-2026"],
   },
 ];

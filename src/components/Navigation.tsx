@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
 import { profile } from "../content/profile";
+import { news } from "../content/news";
 
 const items = [
   ["research", "Research"],
   ["publications", "Publications"],
   ["projects", "Projects"],
   ["teaching", "Teaching"],
+  ...(news.length ? [["news", "News"]] : []),
   ["about", "About"],
 ];
 export function Navigation() {

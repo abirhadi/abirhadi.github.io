@@ -1,4 +1,5 @@
 import type { ResearchId } from "./types";
+
 export const research: {
   id: ResearchId;
   number: string;
@@ -12,7 +13,7 @@ export const research: {
     number: "01",
     title: "Autonomous & verifiable intelligent systems",
     description:
-      "How can autonomous systems interpret requirements, collaborate, and produce behavior we can meaningfully check? I explore agentic AI and autonomous software engineering, with verification as a central research question.",
+      "How can autonomous intelligent systems interpret requirements, coordinate specialized capabilities, and produce behavior that can be systematically evaluated? My research investigates agentic AI and collaborative multi-agent software engineering, including the relationship between requirement interpretation, functional correctness, design diversity, and verification.",
     keywords: ["Agentic AI", "Software verification", "Multi-agent systems"],
     question: "How do we make autonomy accountable?",
   },
@@ -21,21 +22,21 @@ export const research: {
     number: "02",
     title: "Efficient & adaptive machine intelligence",
     description:
-      "Intelligence should adapt to both the task and the resources available. My research connects neural network compression and adaptive model complexity with the broader pursuit of learning systems that evolve over time.",
+      "Building on task-dependent neural network pruning, I investigate continual learning in compressed language and vision-language models and the possibility of reusable computational optimization strategies. The broader question is how such capabilities can be learned, transferred, and coordinated over time while preserving reliability.",
     keywords: [
       "Model compression",
       "Continual learning",
-      "Efficient inference",
+      "Computational optimization",
     ],
-    question: "How much complexity does a task need?",
+    question: "How can intelligence adapt its own computation?",
   },
   {
     id: "perception",
     number: "03",
     title: "Machine perception & intelligent sensing",
     description:
-      "Connecting learning algorithms to physical environments through computer vision and multimodal representations. Research themes include anomaly detection, infrastructure inspection, and the interpretation of heterogeneous sensor data.",
+      "Connecting learning algorithms to physical environments through computer vision and multimodal representations. Current and prior collaborations address infrastructure inspection, thermal and RGB imagery, multimodal anomaly detection, and data-driven agricultural decision support.",
     keywords: ["Computer vision", "Multimodal learning", "Intelligent sensing"],
-    question: "What can machines learn to see?",
+    question: "What can machines learn to see and understand?",
   },
 ];

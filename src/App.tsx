@@ -23,6 +23,7 @@ import { courses } from "./content/teaching";
 import { experience } from "./content/experience";
 import { professionalLinks } from "./content/links";
 import { news } from "./content/news";
+import { researchSupport } from "./content/support";
 import { assetUrl } from "./lib";
 import { useSectionReveal } from "./useSectionReveal";
 
@@ -273,8 +274,9 @@ export default function App() {
                 <em>working on.</em>
               </h2>
               <p>
-                Research themes connecting published foundations with new
-                questions in autonomous systems, adaptive learning, and sensing.
+                Current investigations and research themes connecting published
+                foundations with new questions in autonomous systems, adaptive
+                learning, and sensing.
               </p>
             </div>
             <div className="projects-list">
@@ -354,6 +356,21 @@ export default function App() {
                 </details>
               ))}
             </div>
+            {researchSupport.length > 0 && (
+              <div className="research-support" aria-labelledby="support-title">
+                <h3 id="support-title">Research support &amp; awards</h3>
+                <ul>
+                  {researchSupport.map((s) => (
+                    <li key={s.id}>
+                      <h4>{s.title}</h4>
+                      <p>{s.institution} · {s.period}</p>
+                      <p>{s.project}</p>
+                      <p>{s.status}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </section>
 
@@ -388,6 +405,7 @@ export default function App() {
                   <div className="course-meta">
                     <span>{c.code}</span>
                     {c.semester && <span>{c.semester}</span>}
+                    {c.status && <span>{c.status}</span>}
                   </div>
                   <h3>{c.title}</h3>
                   <p>{c.description}</p>
@@ -439,6 +457,7 @@ export default function App() {
             <h2 id="news-title">
               News & <em>updates.</em>
             </h2>
+            <p className="news-intro">Talks &amp; presentations</p>
             <div className="news-list">
               {[...news]
                 .sort((a, b) => b.date.localeCompare(a.date))
