@@ -130,6 +130,9 @@ export function Publications({ resetKey }: { resetKey: number }) {
                   {p.articleNumber && ` · Article ${p.articleNumber}`}
                 </p>
               )}
+              {p.metadata === "incomplete" && (
+                <p className="venue">Bibliographic details pending verification.</p>
+              )}
               <div className="publication-bottom">
                 <div className="tags">
                   {p.tags.map((tag) => (

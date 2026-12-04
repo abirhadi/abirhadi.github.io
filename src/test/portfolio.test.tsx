@@ -6,6 +6,9 @@ import App from "../App";
 import { Publications } from "../components/Publications";
 import { publications } from "../content/publications";
 import { profile } from "../content/profile";
+import { projects } from "../content/projects";
+import { courses } from "../content/teaching";
+import { news } from "../content/news";
 import { bibtex } from "../lib";
 
 describe("Academic portfolio visitor workflows", () => {
@@ -109,9 +112,30 @@ describe("Academic portfolio visitor workflows", () => {
     }
     expect(screen.queryByRole("link", { name: /Download CV/ })).toBeNull();
     expect(
-      screen.queryByRole("heading", { name: /News & updates/ }),
-    ).toBeNull();
+      screen.getByRole("heading", { name: /News & updates/ }),
+    ).toBeTruthy();
+    expect(screen.getByRole("link", { name: "News" }).getAttribute("href")).toBe(
+      "#news",
+    );
     expect(document.querySelector('a[href^="mailto:"]')).toBeNull();
+  });
+  it("links research to existing publications and distinguishes course development from teaching", () => {
+    const ids = new Set(publications.map((p) => p.id));
+    expect(ids.size).toBe(publications.length);
+    for (const project of projects) {
+      for (const id of project.publicationIds) expect(ids.has(id)).toBe(true);
+    }
+    expect(courses.filter((course) => course.semester)).toHaveLength(4);
+    expect(courses.find((course) => course.code === "CSC 392")?.status).toBe(
+      "In development",
+    );
+    expect(courses.find((course) => course.code === "CSC 392")?.semester).toBeUndefined();
+    expect(new Set(news.map((n) => n.id)).size).toBe(news.length);
+    render(<App />);
+    expect(screen.getByText("In development")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Research support & awards" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /ADAPT-Market/ })).toBeTruthy();
+    expect(screen.getByText("Bibliographic details pending verification.")).toBeTruthy();
   });
   it("suppresses citation export when metadata is incomplete", () => {
     expect(

@@ -11,6 +11,25 @@ function scholarWork(
 // Publisher/Crossref metadata is recorded with provenance. Do not add PDF links without a real public file.
 // Set metadata:'incomplete' if authors or venue have not been checked; BibTeX will be hidden.
 export const publications: Publication[] = [
+  {
+    id: "bridge-delamination-2026",
+    title:
+      "Automated Bridge Deck Delamination Detection Using RGB-Guided Radiometric Thermal Mosaicking and Deep Learning",
+    year: 2026,
+    authors: [
+      "Mostafa Tazarv",
+      "Ammad Khan",
+      "Abir Mohammad Hadi",
+      "Kwanghee Won",
+    ],
+    venue: "Journal of Infrastructure Intelligence and Resilience",
+    type: "Journal article",
+    area: "perception",
+    categories: ["computer-vision", "machine-learning", "artificial-intelligence"],
+    tags: ["Thermal imaging", "Deep learning", "Infrastructure inspection"],
+    metadata: "incomplete",
+    sources: ["https://articlium.com/journal/2017"],
+  },
   scholarWork("0EnyYjriUFMC", {
     id: "irrigation-2026",
     title:

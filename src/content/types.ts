@@ -41,7 +41,7 @@ export interface Project {
   summary: string;
   motivation: string;
   methods: string[];
-  status: "Research theme" | "Ongoing research";
+  status: "Research theme" | "Ongoing research" | "Completed research";
   publicationIds: string[];
   link?: { label: string; url: string };
 }

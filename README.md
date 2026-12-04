@@ -39,7 +39,8 @@ All academic content is in strongly typed files under `src/content/`:
 | `projects.ts`              | Research themes, descriptions, methods, status, related publication IDs, optional links                     |
 | `teaching.ts`              | Course codes, titles, descriptions, optional confirmed semester labels                                      |
 | `experience.ts`            | Academic and industry timeline; unspecified dates remain “Previously”                                       |
-| `news.ts`                  | Verified news only; the whole section stays hidden when empty                                               |
+| `news.ts`                  | Verified news and event listings; section stays hidden when empty                                          |
+| `support.ts`               | Confirmed research support and awards                                                                       |
 | `links.ts`                 | Confirmed public professional profiles                                                                      |
 
 The interface, layout headings, and generic interface text live in reusable components. Changing facts does not require editing JSX. Identity and metadata share `profile.ts`.
@@ -52,7 +53,7 @@ Research-interest filters appear only for categories represented by the data. Ye
 
 ### Add a project or update research
 
-Edit `projects.ts` or `research.ts`. Research projects use native keyboard-operable `<details>` panels. Use `publicationIds` to connect real publication entries. Add a confirmed external link as `{ label, url }`. Current entries are explicitly research themes, without invented funding or outcomes. Keep long-term ambitions distinct from completed work.
+Edit `projects.ts` or `research.ts`. Research projects use native keyboard-operable `<details>` panels. Use `publicationIds` to connect real publication entries. Add a confirmed external link as `{ label, url }`. Entries distinguish research themes, ongoing investigations, and completed research. Research support is recorded separately in `support.ts`. Keep long-term ambitions distinct from completed work.
 
 ### Add news
 
@@ -148,9 +149,9 @@ Unit/integration tests exercise filters, empty-state recovery, verified citation
 ## Remaining personal assets and content
 
 - No portrait or CV has been supplied; both have intentional fallbacks.
-- No author-hosted publication PDFs or confirmed GitHub/ORCID/ResearchGate profiles have been supplied. A verified publisher PDF is linked where available.
-- No verified news, project funding, project repositories, or exact earlier employment dates are published.
-- Semester labels are unset. Course descriptions are editorial summaries of the supplied instructional areas, not official syllabus excerpts.
+- GitHub is linked to the confirmed repository owner. No author-hosted publication PDFs or confirmed ORCID/ResearchGate profiles have been supplied. A verified publisher PDF is linked where available.
+- Dated talk and conference program listings are published in News. A completed Summer 2026 fellowship appears under Research support. Other support records and exact earlier employment dates remain subject to verification.
+- Semester labels cover four courses taught through Fall 2026; the NLP topics course is marked in development. Course descriptions are editorial summaries, not official syllabus excerpts.
 - The October 18, 2026 Scholar snapshot contains 12 records representing 11 unique works. Duplicate dissertation listings were merged. Bibliographic details were cross-checked against publisher-deposited Crossref records, the institutional dissertation repository, and the author-uploaded poster; provenance is recorded in `CONTENT_SOURCES.md` and the content data.
 - The existing personal website linked the same Google Scholar profile that the user subsequently confirmed.
 
