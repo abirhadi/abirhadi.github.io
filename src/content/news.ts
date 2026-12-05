@@ -7,7 +7,7 @@ export const news: NewsItem[] = [
     date: "2026-11-23",
     title:
       "Conference contribution: ADAPT-Market: A Leakage-Aware Multi-Stream Framework for Agentic Market Decision Support Under Uncertainty — Abir Mohammad Hadi and Mahathi Koutha, 2026 Decision Sciences Institute Annual Conference program.",
-    url: "https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=136",
+    url: "https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=159",
   },
   {
     id: "ieee-cincinnati-2026-talk",
