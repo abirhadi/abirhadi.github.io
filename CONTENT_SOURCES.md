@@ -40,7 +40,7 @@ Verified publisher PDF: https://www.mecs-press.org/ijeme/ijeme-v9-n1/IJEME-V9-N1
 The researcher-supplied academic update is the basis for the revised research questions, ongoing project descriptions, Summer 2026 fellowship and completion status, course history through Fall 2026, and the NLP course's development status. Descriptions are editorial and do not claim achieved formal guarantees or unpublished experimental outcomes.
 
 - Bridge delamination journal article: title, four authors, venue, and year are corroborated by the journal index at https://articlium.com/journal/2017 and the researcher's publication update. Publisher/DOI and final bibliographic status remain unverified; the new record is marked incomplete, without a citation export or fabricated DOI, article number, or direct paper link.
-- DSI conference contribution: official 2026 program, session 362, November 23, https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=136. Program listing establishes title, authors, and scheduled date, not attendance or a proceedings publication.
+- DSI conference contribution: official 2026 program, session 364, November 23, https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=159. Program listing establishes title, authors, and scheduled date, not attendance or a proceedings publication.
 - IEEE Cincinnati Section talk: official event announcement for October 22, https://ieeecincinnati.org/2026/10/15/4569/. The published title is retained.
 - GitHub profile: confirmed repository owner, https://github.com/abirhadi.
 
