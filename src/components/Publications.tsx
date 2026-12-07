@@ -155,7 +155,9 @@ export function Publications({ resetKey }: { resetKey: number }) {
                         ? "Repository"
                         : p.type === "Poster"
                           ? "Poster"
-                          : "Paper"}{" "}
+                          : p.type === "Preprint"
+                            ? "arXiv"
+                            : "Paper"}{" "}
                       <ArrowUpRight size={14} />
                     </a>
                   )}

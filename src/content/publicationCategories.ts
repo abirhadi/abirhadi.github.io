@@ -22,6 +22,7 @@ export const publicationTypeLabels: Record<PublicationType, string> = {
   "Book chapter": "BOOK CHAPTER",
   "Doctoral dissertation": "DISSERTATION",
   Poster: "POSTER",
+  Preprint: "PREPRINT",
 };
 
 export function scholarCitationUrl(citationId: string) {

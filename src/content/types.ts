@@ -9,7 +9,8 @@ export type PublicationType =
   | "Conference paper"
   | "Book chapter"
   | "Doctoral dissertation"
-  | "Poster";
+  | "Poster"
+  | "Preprint";
 export interface Publication {
   id: string;
   title: string;

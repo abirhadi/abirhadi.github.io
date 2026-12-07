@@ -51,6 +51,25 @@ describe("Academic portfolio visitor workflows", () => {
       ).value,
     ).toBe("all");
   });
+  it("lists the trust paper as a preprint and exports an arXiv citation", async () => {
+    const user = userEvent.setup();
+    render(<Publications resetKey={0} />);
+    await user.selectOptions(
+      screen.getByRole("combobox", { name: "Publication type" }),
+      "Preprint",
+    );
+    const card = screen.getByRole("article");
+    expect(within(card).getByRole("heading").textContent).toMatch(
+      /Governing Dynamics of Asymmetric Trust Evolution/,
+    );
+    expect(within(card).getByRole("link").getAttribute("href")).toBe(
+      "https://arxiv.org/abs/2612.06489",
+    );
+    const citation = bibtex(publications.find((p) => p.id === "asymmetric-trust-2026")!);
+    expect(citation).toContain("@misc{");
+    expect(citation).toContain("howpublished = {arXiv:2612.06489 [cs.MA]}");
+    expect(citation).toContain("url = {https://arxiv.org/abs/2612.06489}");
+  });
   it("exports a real verified citation and copies it to the clipboard", async () => {
     const user = userEvent.setup();
     render(<Publications resetKey={0} />);
