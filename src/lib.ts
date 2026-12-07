@@ -16,6 +16,7 @@ export function bibtex(publication: Publication): string | undefined {
     "Book chapter": ["incollection", "booktitle"],
     "Doctoral dissertation": ["phdthesis", "school"],
     Poster: ["misc", "howpublished"],
+    Preprint: ["misc", "howpublished"],
   } as const;
   const [entryType, venueField] = citationTypes[publication.type];
   const fields = {

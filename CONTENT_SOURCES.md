@@ -45,3 +45,7 @@ The researcher-supplied academic update is the basis for the revised research qu
 - GitHub profile: confirmed repository owner, https://github.com/abirhadi.
 
 The prior October Scholar snapshot is not represented as a fresh Scholar import. Existing bibliographic records are preserved.
+
+## December 7, 2026 preprint addition
+
+- Asymmetric trust evolution preprint: https://arxiv.org/abs/2612.06489. The arXiv record lists Abir Hadi as the sole author, the subject as Multiagent Systems (cs.MA), and v1 as submitted December 3, 2026. The listing links directly to arXiv and does not imply peer review or journal publication.

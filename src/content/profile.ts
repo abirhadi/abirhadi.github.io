@@ -1,6 +1,6 @@
 export const profile = {
   name: "Abir Mohammad Hadi",
-  publicationNameVariants: ["Abir M. Hadi", "Abir M Hadi"],
+  publicationNameVariants: ["Abir M. Hadi", "Abir M Hadi", "Abir Hadi"],
   suffix: "Ph.D.",
   shortName: "Abir Hadi",
   initials: "AH",

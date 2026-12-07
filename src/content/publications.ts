@@ -12,6 +12,21 @@ function scholarWork(
 // Set metadata:'incomplete' if authors or venue have not been checked; BibTeX will be hidden.
 export const publications: Publication[] = [
   {
+    id: "asymmetric-trust-2026",
+    title:
+      "Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance",
+    year: 2026,
+    authors: ["Abir Hadi"],
+    venue: "arXiv:2612.06489 [cs.MA]",
+    type: "Preprint",
+    area: "autonomous",
+    categories: ["artificial-intelligence"],
+    tags: ["Multi-agent systems", "Trust and reliance", "Verification"],
+    url: "https://arxiv.org/abs/2612.06489",
+    metadata: "verified",
+    sources: ["https://arxiv.org/abs/2612.06489"],
+  },
+  {
     id: "bridge-delamination-2026",
     title:
       "Automated Bridge Deck Delamination Detection Using RGB-Guided Radiometric Thermal Mosaicking and Deep Learning",
