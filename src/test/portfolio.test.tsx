@@ -154,7 +154,33 @@ describe("Academic portfolio visitor workflows", () => {
     expect(screen.getByText("In development")).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Research support & awards" })).toBeTruthy();
     expect(screen.getByRole("link", { name: /ADAPT-Market/ })).toBeTruthy();
-    expect(screen.getByText("Bibliographic details pending verification.")).toBeTruthy();
+  });
+  it("keeps the bridge delamination citation pending until verified", () => {
+    const paper = publications.find((p) => p.id === "bridge-delamination-2026")!;
+    expect(paper.metadata).toBe("incomplete");
+    expect(paper.doi).toBeUndefined();
+    expect(paper.volume).toBeUndefined();
+    expect(paper.issue).toBeUndefined();
+    expect(paper.articleNumber).toBeUndefined();
+    expect(paper.sources).toContain(
+      "https://www.scilit.com/publications/ccacd1291f53169a007c2b9f39a06e2f",
+    );
+    expect(bibtex(paper)).toBeUndefined();
+    render(<Publications resetKey={0} />);
+    const card = screen
+      .getByRole("heading", { name: paper.title })
+      .closest("article")!;
+    expect(
+      within(card).getByText("Bibliographic details pending verification."),
+    ).toBeTruthy();
+    expect(within(card).queryByRole("button", { name: /View BibTeX/ })).toBeNull();
+    expect(within(card).queryByRole("link")).toBeNull();
+  });
+  it("does not treat a candidate DOI as verified citation metadata", () => {
+    const paper = publications.find((p) => p.id === "bridge-delamination-2026")!;
+    expect(
+      bibtex({ ...paper, doi: "10.1016/j.iintel.2026.100263" }),
+    ).toBeUndefined();
   });
   it("suppresses citation export when metadata is incomplete", () => {
     expect(
