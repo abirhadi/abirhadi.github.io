@@ -43,7 +43,10 @@ export const publications: Publication[] = [
     categories: ["computer-vision", "machine-learning", "artificial-intelligence"],
     tags: ["Thermal imaging", "Deep learning", "Infrastructure inspection"],
     metadata: "incomplete",
-    sources: ["https://articlium.com/journal/2017"],
+    sources: [
+      "https://articlium.com/journal/2017",
+      "https://www.scilit.com/publications/ccacd1291f53169a007c2b9f39a06e2f",
+    ],
   },
   scholarWork("0EnyYjriUFMC", {
     id: "irrigation-2026",

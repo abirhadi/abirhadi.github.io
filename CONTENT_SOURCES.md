@@ -49,3 +49,11 @@ The prior October Scholar snapshot is not represented as a fresh Scholar import.
 ## December 7, 2026 preprint addition
 
 - Asymmetric trust evolution preprint: https://arxiv.org/abs/2612.06489. The arXiv record lists Abir Hadi as the sole author, the subject as Multiagent Systems (cs.MA), and v1 as submitted December 3, 2026. The listing links directly to arXiv and does not imply peer review or journal publication.
+
+## December 12, 2026 bridge delamination DOI check
+
+- Scilit: https://www.scilit.com/publications/ccacd1291f53169a007c2b9f39a06e2f — matches the title, ordered author list, journal and article type; lists candidate DOI `10.1016/j.iintel.2026.100263`, November 23, 2026 and volume 6(1). These are secondary-source claims, not publisher verification.
+- Articlium: https://articlium.com/journal/2017 — corroborates the title and authors; retained as an earlier secondary source.
+- Attempted authoritative checks: https://doi.org/10.1016/j.iintel.2026.100263, https://api.crossref.org/works/10.1016/j.iintel.2026.100263 and https://api.elsevier.com/content/article/doi/10.1016/j.iintel.2026.100263 were inaccessible in this review. This does not establish that the DOI is invalid.
+- Citation year remains unresolved: Elsevier's December 2026 issue is volume 5(4) (https://www.sciencedirect.com/science/article/pii/S2772991526000368). Volume 6(1) may use a 2027 issue year distinct from the 2026 online date. The DOI suffix alone does not establish an article number.
+- Decision: retain `metadata: "incomplete"`, the existing provisional display year and stable publication ID. Do not populate DOI, volume, issue, article number or paper/PDF links, or enable BibTeX until a publisher or publisher-deposited Crossref record confirms the citation metadata. Record the online and issue dates separately in provenance when confirmed.
