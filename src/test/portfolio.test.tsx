@@ -155,31 +155,57 @@ describe("Academic portfolio visitor workflows", () => {
     expect(screen.getByRole("heading", { name: "Research support & awards" })).toBeTruthy();
     expect(screen.getByRole("link", { name: /ADAPT-Market/ })).toBeTruthy();
   });
-  it("keeps the bridge delamination citation pending until verified", () => {
+  it("exports the publisher-verified bridge delamination issue citation", async () => {
+    const user = userEvent.setup();
     const paper = publications.find((p) => p.id === "bridge-delamination-2026")!;
-    expect(paper.metadata).toBe("incomplete");
-    expect(paper.doi).toBeUndefined();
-    expect(paper.volume).toBeUndefined();
-    expect(paper.issue).toBeUndefined();
-    expect(paper.articleNumber).toBeUndefined();
+    expect(paper.metadata).toBe("verified");
+    expect(paper.year).toBe(2027);
+    expect(paper.doi).toBe("10.1016/j.iintel.2026.100263");
+    expect(paper.volume).toBe("6");
+    expect(paper.issue).toBe("1");
+    expect(paper.articleNumber).toBe("100263");
+    expect(paper.sources).toContain(
+      "https://www.sciencedirect.com/journal/journal-of-infrastructure-intelligence-and-resilience/vol/6/issue/1",
+    );
     expect(paper.sources).toContain(
       "https://www.scilit.com/publications/ccacd1291f53169a007c2b9f39a06e2f",
     );
-    expect(bibtex(paper)).toBeUndefined();
+    const citation = bibtex(paper);
+    expect(citation).toContain("@article{");
+    expect(citation).toContain("year = {2027}");
+    expect(citation).toContain("volume = {6}");
+    expect(citation).toContain("number = {1}");
+    expect(citation).toContain("eid = {100263}");
+    expect(citation).toContain("doi = {10.1016/j.iintel.2026.100263}");
+    expect(citation).not.toContain("pages = {100263}");
     render(<Publications resetKey={0} />);
-    const card = screen
-      .getByRole("heading", { name: paper.title })
-      .closest("article")!;
+    await user.selectOptions(
+      screen.getByRole("combobox", { name: "Publication year" }),
+      "2027",
+    );
+    const card = screen.getByRole("article");
+    expect(within(card).getByRole("heading", { name: paper.title })).toBeTruthy();
     expect(
-      within(card).getByText("Bibliographic details pending verification."),
+      within(card).getByText(
+        "Journal of Infrastructure Intelligence and Resilience, 6(1) · Article 100263",
+      ),
     ).toBeTruthy();
-    expect(within(card).queryByRole("button", { name: /View BibTeX/ })).toBeNull();
-    expect(within(card).queryByRole("link")).toBeNull();
+    expect(
+      within(card).queryByText("Bibliographic details pending verification."),
+    ).toBeNull();
+    expect(within(card).getByRole("link").getAttribute("href")).toBe(
+      "https://doi.org/10.1016/j.iintel.2026.100263",
+    );
+    await user.click(within(card).getByRole("button", { name: /View BibTeX/ }));
+    const dialog = screen.getByRole("dialog");
+    expect(
+      (within(dialog).getByRole("textbox") as HTMLTextAreaElement).value,
+    ).toBe(citation);
   });
   it("does not treat a candidate DOI as verified citation metadata", () => {
     const paper = publications.find((p) => p.id === "bridge-delamination-2026")!;
     expect(
-      bibtex({ ...paper, doi: "10.1016/j.iintel.2026.100263" }),
+      bibtex({ ...paper, metadata: "incomplete" }),
     ).toBeUndefined();
   });
   it("suppresses citation export when metadata is incomplete", () => {
