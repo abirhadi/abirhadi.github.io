@@ -30,7 +30,7 @@ export const publications: Publication[] = [
     id: "bridge-delamination-2026",
     title:
       "Automated Bridge Deck Delamination Detection Using RGB-Guided Radiometric Thermal Mosaicking and Deep Learning",
-    year: 2026,
+    year: 2027,
     authors: [
       "Mostafa Tazarv",
       "Ammad Khan",
@@ -42,8 +42,14 @@ export const publications: Publication[] = [
     area: "perception",
     categories: ["computer-vision", "machine-learning", "artificial-intelligence"],
     tags: ["Thermal imaging", "Deep learning", "Infrastructure inspection"],
-    metadata: "incomplete",
+    doi: "10.1016/j.iintel.2026.100263",
+    volume: "6",
+    issue: "1",
+    articleNumber: "100263",
+    publisher: "Elsevier",
+    metadata: "verified",
     sources: [
+      "https://www.sciencedirect.com/journal/journal-of-infrastructure-intelligence-and-resilience/vol/6/issue/1",
       "https://articlium.com/journal/2017",
       "https://www.scilit.com/publications/ccacd1291f53169a007c2b9f39a06e2f",
     ],
